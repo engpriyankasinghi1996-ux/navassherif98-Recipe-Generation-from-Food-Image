@@ -1,7 +1,7 @@
 #  Recipe-Generation-from-Food-Image
 
-![image-alt]([https://github.com/-Recipe-Generation-from-Food-] 
-  
+![image-alt](https://github.com/-Recipe-Generation-from-Food)
+
 Are you ever in the situation where you have a mouthwatering picture of a delicious dish but no idea how to recreate it? Look no further! Our "Recipe Generation from Food Images" project harnesses the power of deep learning to provide you with a solution.
 
 Overview:
