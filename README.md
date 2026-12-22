@@ -22,11 +22,11 @@ Endless Culinary Exploration: Discover new recipes and cuisines by simply snappi
 Prerequisite :
 Download these files and replace it with the files in this folder "Foodimg2Ing/data/"
 
-Model (Modelbest.ckpt) : Download Modelbest.ckpt
+Model (Modelbest.ckpt) :  Download Modelbest.ckpt 
 
-Ingredients (ingr_vocab.pkl) : Download ingr_vocab.pkl
+Ingredients (ingr_vocab.pkl) :  Download ingr_vocab.pkl 
 
-Instruction (instr_vocab.pkl) : Download instr_vocab.pkl
+Instruction (instr_vocab.pkl) :  Download instr_vocab.pkl 
 
 To run the Code :
 Open Terminal (cmd)
